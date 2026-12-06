@@ -214,3 +214,30 @@ Description: Aakash AI OS personal operating system layer
  Streamlit dashboard on 127.0.0.1:8501. Includes the `aakash` command and
  the `aakash-desktop` app (Qt window: chat with Aakash, approve his proposals).
 
+Package: aakash-ai-os
+Architecture: all
+Version: 3.24.1
+Priority: optional
+Section: admin
+Maintainer: Rajkumar Manichelvan <remoraj4@gmail.com>
+Installed-Size: 1156
+Depends: python3 (>= 3.10), python3-venv, python3-pip, adduser, systemd, curl, init-system-helpers
+Recommends: xdg-utils, rsync, python3-pyside6.qtwidgets
+Suggests: aakash-llm
+Filename: pool/testing/aakash-ai-os_3.24.1_all.deb
+Size: 290800
+MD5sum: add1e4f217cdc6a3aab1206ad642d739
+SHA1: 0eebd9cf020255af2a9bcc8a4a3d534a16f0e513
+SHA256: 830bef42d0cab4da09f4c26287ae428a3a76402fff0f7d324cb83a4588622097
+SHA512: 3f4badd148d08f74aeb9e015b4ebf48a0d10e1625f5d026f78dd8e4bc62e6701ee3db4e81a800b0b30d992f6d7efed8c5b8f7baf611ce1a6991ec142476b4aea
+Homepage: https://atgconcordia.com
+Description: Aakash AI OS personal operating system layer
+ The AI layer of Aakash AI OS: a Commander that ranks and routes work,
+ three-tier memory (session, profile, behavioural), Identity Engine rules
+ (force clarity, reduce scope, push on overdue work) and a self-evolution
+ loop that adjusts strictness from your real completion record.
+ .
+ Runs as two local services: a FastAPI API on 127.0.0.1:8000 and a
+ Streamlit dashboard on 127.0.0.1:8501. Includes the `aakash` command and
+ the `aakash-desktop` app (Qt window: chat with Aakash, approve his proposals).
+
