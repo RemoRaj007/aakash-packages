@@ -4,27 +4,27 @@ Hash: SHA512
 Architectures: amd64
 Codename: testing
 Components: main
-Date: Sun, 06 Dec 2026 18:05:47 +0000
+Date: Mon, 07 Dec 2026 15:24:58 +0000
 Label: Aakash AI OS
 Origin: Aakash AI OS
 Suite: testing
-Valid-Until: Sat, 06 Mar 2027 18:05:47 UTC
+Valid-Until: Sun, 07 Mar 2027 15:24:58 UTC
 MD5Sum:
  bfdc954773bfa0259a44db97212922ac            13036 main/binary-amd64/Packages
- 4d6eb80dd75528031a492457c1883d67             2650 main/binary-amd64/Packages.gz
+ f1bdf074b0a4396e81be041c0aa2024a             2650 main/binary-amd64/Packages.gz
 SHA1:
  c85b9c8ce443b5986fdf16bd47b4e00a9fe25882            13036 main/binary-amd64/Packages
- 27008243e5caecf3e5ca3318a176bfa0ae594039             2650 main/binary-amd64/Packages.gz
+ 405b8aa0ab5c3225769a156786960de915505e46             2650 main/binary-amd64/Packages.gz
 SHA256:
  f8d4205309cdae09691e460d447e70b46bd28137eae1d7ce17077f38008de8f6            13036 main/binary-amd64/Packages
- 08fcb4f653e974d671ed436593982cf28d874ea4872cc13b852cc7affc9d2d0e             2650 main/binary-amd64/Packages.gz
+ 2e33c3217401d72cadc71827c8c6fab563f5f49c13a3fd48ff68bc897f9bc987             2650 main/binary-amd64/Packages.gz
 SHA512:
  71449ec970fa4ce561524bff24f2b8deb2d8477510b8bf9368c601995d8ad7baa237cfb5f9130de98d82390ea6482a638f964a5135e59b224adc17888a524ffe            13036 main/binary-amd64/Packages
- 5ebd09d842fe9fdc024c0790d348c563145f8e5de8e33f34b8295dab33f34284524604e3fed818b3d87c30fc40b32c4e1fd1de72044345da4423625c1bbd0211             2650 main/binary-amd64/Packages.gz
+ ba5c61198a61e0e207ae2ca8ef6eba69d99480779afa5f0dfaa8a3cf25d685d409e82eca1f44b0564c1703d73eba7b8de140d8438ad501bc60c2d9dd17baf079             2650 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQThLzrKZFv/ABYDfcSLS4sojFx0TAUCaxWj+wAKCRCLS4sojFx0
-TJbIAQCn+9CNxXY0oQjT+YayxRE92d5TxbfzqqRgEBprmhZdDAEAq/k11WO/GkXC
-p5lrW1xoLM1spY4QXBTJhwuijD3OTwE=
-=borY
+iHUEARYKAB0WIQThLzrKZFv/ABYDfcSLS4sojFx0TAUCaxbPygAKCRCLS4sojFx0
+TLfLAP0YwTNKrUGZ6qzc0Rnlk0wgPdKmE08l6PBdVThDuRBx6AD/Yrc3hy8WnPzt
+CmWaOvgieg9T13LlnkS579/lN2mefgI=
+=22tK
 -----END PGP SIGNATURE-----
