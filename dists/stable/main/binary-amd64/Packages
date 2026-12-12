@@ -430,3 +430,55 @@ Description: Aakash AI OS personal operating system layer
  Streamlit dashboard on 127.0.0.1:8501. Includes the `aakash` command and
  the `aakash-desktop` app (Qt window: chat with Aakash, approve his proposals).
 
+Package: aakash-ai-os
+Architecture: all
+Version: 3.24.9
+Priority: optional
+Section: admin
+Maintainer: Rajkumar Manichelvan <remoraj4@gmail.com>
+Installed-Size: 1160
+Depends: python3 (>= 3.10), python3-venv, python3-pip, adduser, systemd, curl, init-system-helpers
+Recommends: xdg-utils, rsync, python3-pyside6.qtwidgets
+Suggests: aakash-llm
+Filename: pool/stable/aakash-ai-os_3.24.9_all.deb
+Size: 292976
+MD5sum: 5074791be4c84e3a39204d173ccd986c
+SHA1: 0002090e3cd30dc79d217f63224765d87bd8939e
+SHA256: 5240e494172a3a489acd69332a57e71386aadeed7dd178691329456544bf8ce8
+SHA512: 04ab0ae3bbf4eff1bac35fa95b8ed96e4cfd09fba446e68c6953a82e6de9f6d5d08203a03e252042b57c6623a20df6624a31bc6987a793d97db7db98c4aadcd9
+Homepage: https://atgconcordia.com
+Description: Aakash AI OS personal operating system layer
+ The AI layer of Aakash AI OS: a Commander that ranks and routes work,
+ three-tier memory (session, profile, behavioural), Identity Engine rules
+ (force clarity, reduce scope, push on overdue work) and a self-evolution
+ loop that adjusts strictness from your real completion record.
+ .
+ Runs as two local services: a FastAPI API on 127.0.0.1:8000 and a
+ Streamlit dashboard on 127.0.0.1:8501. Includes the `aakash` command and
+ the `aakash-desktop` app (Qt window: chat with Aakash, approve his proposals).
+
+Package: aakash-llm
+Architecture: amd64
+Version: 3.24.9+llamab12257
+Priority: optional
+Section: misc
+Maintainer: Rajkumar Manichelvan <remoraj4@gmail.com>
+Installed-Size: 17140
+Depends: adduser, systemd, libc6, libstdc++6, libgcc-s1, libgomp1
+Enhances: aakash-ai-os
+Filename: pool/stable/aakash-llm_3.24.9+llamab12257_amd64.deb
+Size: 4829884
+MD5sum: 647ce7b553215907401983e42dff13ad
+SHA1: da87717a3e64ae3406fd582a8bf5a00b4b76260c
+SHA256: 631136e56e2f6b4b2aad1c7d148e7c3ee7c83586b093f5b1858245519161d577
+SHA512: f4d477fc19f7d374ed23fdf5947df180115162923e4f495ed4a93a152d234903afaac2c9c7ec93db2600a0bafe09ed55a78039869e9362df3ca71faf3c2b2a1b
+Homepage: https://github.com/ggml-org/llama.cpp
+Description: local model server for Aakash AI OS (llama.cpp llama-server)
+ Optional add-on for Aakash AI OS: llama.cpp's llama-server built from a
+ pinned, hash-checked upstream release (b12257), run as the
+ aakash-llm.service on 127.0.0.1:8080 only, sandboxed by systemd.
+ .
+ No model is included or downloaded. Choose one with `aakash model`.
+ Installing this package points Aakash (aakash-ai-os) at the local server;
+ removing it returns Aakash to his default engine.
+
