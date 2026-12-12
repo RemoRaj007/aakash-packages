@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sat, 12 Dec 2026 07:08:54 +0000
+Label: Aakash AI OS
+Origin: Aakash AI OS
+Suite: stable
+Valid-Until: Fri, 12 Mar 2027 07:08:54 UTC
+MD5Sum:
+ 4fa80f54e466cd197345519cddac8d0e            18238 main/binary-amd64/Packages
+ 06e8b30e241cf99c9697c3d8a263426b             3397 main/binary-amd64/Packages.gz
+SHA1:
+ b1e755115f5c61f46a16c2cae3226db4c0dd6503            18238 main/binary-amd64/Packages
+ 081adda1ef2cd3789473ebfb15fcd53b39127f6b             3397 main/binary-amd64/Packages.gz
+SHA256:
+ c1bc0c239e76b025088c3cd20a4094dcf01c626436dee878e6c8297f7bcd3fb2            18238 main/binary-amd64/Packages
+ 9bb9690038e74c95823846363bc588e801ea51af028d62a215f4e48883b4ab9c             3397 main/binary-amd64/Packages.gz
+SHA512:
+ e692bd9e7bf2bf004d7c83d70823953b9c011341a4c255b0cb20f17482232731da6afcb8a68b05272c62a37f375961afc46612098e689e681f8bc15cf9bce8ce            18238 main/binary-amd64/Packages
+ a7becff9ecab163e308370c2843343fd99db24ae77eb6cb768799c6c055fde6fc75211a0aa2904119de408e0849bd4f8d045aa5d204cd2debfdd70914055ad97             3397 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQThLzrKZFv/ABYDfcSLS4sojFx0TAUCaxzzBgAKCRCLS4sojFx0
+TCCVAP9N7Acy9R3cPaExiiMpraLFBRhhbFFmodUrsx20uXhZfgD/WQdAR6jOCvht
+WLqrf4+x0fbxiARJmnbaiZOKuiUlxg4=
+=3Hhr
+-----END PGP SIGNATURE-----
