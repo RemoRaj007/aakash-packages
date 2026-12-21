@@ -1,20 +1,20 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 14 Dec 2026 20:55:38 +0000
+Date: Mon, 21 Dec 2026 11:51:00 +0000
 Label: Aakash AI OS
 Origin: Aakash AI OS
 Suite: stable
-Valid-Until: Sun, 14 Mar 2027 20:55:38 UTC
+Valid-Until: Sun, 21 Mar 2027 11:51:00 UTC
 MD5Sum:
  85094cd2f00fb0c435f4e22405d0cc96            23307 main/binary-amd64/Packages
- 47b517bf913a261a60c7aaa0a4f3ff68             4519 main/binary-amd64/Packages.gz
+ 1e2fad09234d30a5a2fd8f74186267bd             4519 main/binary-amd64/Packages.gz
 SHA1:
  93f0d1c6f91747fda26442faee367b66a7de4f5e            23307 main/binary-amd64/Packages
- 2fedcfe00e422996d6764f7aa07ae403532f71da             4519 main/binary-amd64/Packages.gz
+ af2cd2db98dc0e545469b5bc8be135ab61faf2a9             4519 main/binary-amd64/Packages.gz
 SHA256:
  0db8ab8564f8026b1d64e932304f088d5a7092a79d3f7c6e7b9d82ef1e4aa05f            23307 main/binary-amd64/Packages
- 802a5eab20db3ff9763c6359428970d33b91dc095d43ea241cf1a6c001334372             4519 main/binary-amd64/Packages.gz
+ 1696f63e5f674cf74647f9bb2a05506986216bdd3d307481620e244179cbecf9             4519 main/binary-amd64/Packages.gz
 SHA512:
  1fe501b7e2633a1484b2f900509f587428662a56714f59ee76287b128e51d349b6479ffa0570556abcc2e2aea65ece81a7daae3dbe9ab9bf7b05923de2f37409            23307 main/binary-amd64/Packages
- 9eb69c9f47158a257362d5e86d2ced1ab58bbb5f9a249d161d526fef60d95f47c66065c887e186940c29f15522f8ac368bb43a0832a0076716e9eea0957ed5dd             4519 main/binary-amd64/Packages.gz
+ 253c39c5f43ad87f9ef19fee8462414c2de8a1cb445f527defb8e2b23cbd9d73cac7eaf8a3effa204a8207d643b9d1b71a0e9710b20bc1c396429f0150f6c626             4519 main/binary-amd64/Packages.gz

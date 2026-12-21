@@ -4,27 +4,27 @@ Hash: SHA512
 Architectures: amd64
 Codename: testing
 Components: main
-Date: Mon, 14 Dec 2026 20:55:38 +0000
+Date: Mon, 21 Dec 2026 11:51:00 +0000
 Label: Aakash AI OS
 Origin: Aakash AI OS
 Suite: testing
-Valid-Until: Sun, 14 Mar 2027 20:55:38 UTC
+Valid-Until: Sun, 21 Mar 2027 11:51:00 UTC
 MD5Sum:
  b183dfd8ae729b970bfe5f44ed3dd474            23325 main/binary-amd64/Packages
- 79cf656f59e4f6fabec22e4b43c72cff             4518 main/binary-amd64/Packages.gz
+ 528b0b47db76e374143aaaa2586a6fb4             4518 main/binary-amd64/Packages.gz
 SHA1:
  e98cf5a80e0247489917610b90a30fc60a8fdc76            23325 main/binary-amd64/Packages
- 482e320bb469b2a8fe2bad74aaf864c6b4c20c49             4518 main/binary-amd64/Packages.gz
+ 3ed7b5e6a7e65abbe25dd6e6c1ddc804161d9544             4518 main/binary-amd64/Packages.gz
 SHA256:
  1896c479007c6a9cac105438650a624086384ce58e6c596c39dc237378c7275f            23325 main/binary-amd64/Packages
- fb3f2442598b06a59e82b9b9d3a075376df6fa7e7eddc35dd2294d735522f13d             4518 main/binary-amd64/Packages.gz
+ 55ef5edc6601b1c3c6b98508b3fa3d316833fdd22187e7040e6c1b08e9229d96             4518 main/binary-amd64/Packages.gz
 SHA512:
  9d9ce39449b14d32f23856ed837723b40508b26b0f41e4e0bd5ba0501cd6ebec53b08a2800fed03d7bbd20803f1a13886ec1a38f0084c3931c64852ea4c47c6f            23325 main/binary-amd64/Packages
- c5f71e21aa988cb14ac63d7506cf1529c7dacc243c21e663920a0a4b8c7b6944ceb55038f1257ae68751ebeac8d7500bbb8d3fc9c1d73930a26b98c0ae0f1726             4518 main/binary-amd64/Packages.gz
+ 7d47ee73667d70b09112b8f87229213726f4426efe254e84959f263280abd6727e1bd0e5cd95454c8260d80c03f9cb9af21a2f59371d322508ae9807d3bf880d             4518 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQThLzrKZFv/ABYDfcSLS4sojFx0TAUCayBXygAKCRCLS4sojFx0
-TIptAP4i1IAXEaGM1uGyYZz7aTCroc/xLn1Zh6Y6npvCMLEuAAD+NtM6Lj9K3qD8
-baMXfT/I9/JpxkwcwN4CygjXkWExiAw=
-=rwP0
+iHUEARYKAB0WIQThLzrKZFv/ABYDfcSLS4sojFx0TAUCaykSpAAKCRCLS4sojFx0
+TH6wAP9Mq79OTYoLJJEfXaRi4Q5FpMvR+k+A4cekJAW9x9tIBwEA6gmvdPkfavnK
+mLHSlWnMEJpAhuVPCOSHCX0aZ//iOwQ=
+=lktb
 -----END PGP SIGNATURE-----
