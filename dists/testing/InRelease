@@ -4,27 +4,27 @@ Hash: SHA512
 Architectures: amd64
 Codename: testing
 Components: main
-Date: Sat, 26 Dec 2026 22:21:06 +0000
+Date: Sat, 26 Dec 2026 22:24:02 +0000
 Label: Aakash AI OS
 Origin: Aakash AI OS
 Suite: testing
-Valid-Until: Fri, 26 Mar 2027 22:21:06 UTC
+Valid-Until: Fri, 26 Mar 2027 22:24:02 UTC
 MD5Sum:
- 3943772722ec97f8a437e1cc545d0ae0            51107 main/binary-amd64/Packages
- 4d0297cf538d772c6d2a5ccfcf365799             8562 main/binary-amd64/Packages.gz
+ 0490ccd375a04afecd8f4428e3165a4a            52455 main/binary-amd64/Packages
+ 2ab757279bbc0c4882fbdb7675a86da8             8759 main/binary-amd64/Packages.gz
 SHA1:
- 525c4ff506bd07c67ddbe6e6d9af9c19e3cbfe49            51107 main/binary-amd64/Packages
- ec724fc56ff8053489ed58f6bc2e5288ca36c093             8562 main/binary-amd64/Packages.gz
+ 79a03b80bf269603ea7908e1b1de780e0739fcb8            52455 main/binary-amd64/Packages
+ eb6e1636f7bbbab2123f82eb97d91984896504f2             8759 main/binary-amd64/Packages.gz
 SHA256:
- 7b56a6b51b0d77251308a29661562e2295de2803ebeb3367a6c064def198ef0c            51107 main/binary-amd64/Packages
- 6493c1150c068426ddfd639f39a8b49689bb7e1975572d3aad402e0c1fe95df9             8562 main/binary-amd64/Packages.gz
+ adcaf95221f6b4602f6e85c9551477776101567c4b047732aec66a16b0fc500b            52455 main/binary-amd64/Packages
+ 8ea8dfceb6064640530de47ab5be50bce1350e739308da1f9ca0f01014bc14f5             8759 main/binary-amd64/Packages.gz
 SHA512:
- 3046069a35733d05a46e82a170b6fda99ad84e05baa62893937050ccecf34597ec6bf3245231408a3a11fc05c9e9fde635317134b4442f0f7852b02be757bb15            51107 main/binary-amd64/Packages
- 64c8fb1b428c5bf1de38c96d9aa9a4524f28f76d3f3f749570f39ec878a31eaa3e7b49cba76e8bca72faf7643859b319a894a7861bafa0aa963c51f557450de6             8562 main/binary-amd64/Packages.gz
+ 074d475bad7d10b67736f3420dddc29b2db462e732026bba742fe2e97c37415e6743ac925010bbbb8efb1060d402573d09a381f303152829665a18bd6c7cc6eb            52455 main/binary-amd64/Packages
+ 24d06c309b2668ce503b802e4af9cbdac7b4be96f9381567240a4863991af88c32d78d97425d11449ee6004f9fc7812b25431de1200cb7702af934ff8394ad68             8759 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQThLzrKZFv/ABYDfcSLS4sojFx0TAUCazA90gAKCRCLS4sojFx0
-TIN0AQD4t98H2/GyVYAL2RGsZ5o1pjwJ/bWOBkqyJ+UgZ6+HNwD/XQ+zhO1AMzCo
-5BGphQGdqSyaSjU5005ioMySWQtN1QI=
-=R5SH
+iHUEARYKAB0WIQThLzrKZFv/ABYDfcSLS4sojFx0TAUCazA+ggAKCRCLS4sojFx0
+TLHaAPwMuWYigJKjMShdxMqRJy82kUa6MHGuxmtdzBF3v7GmzQEA72Uw4fXtBfvz
+JZT/0Z1nqMbcfof23GKLhaR5fXf/ywA=
+=0XwF
 -----END PGP SIGNATURE-----
