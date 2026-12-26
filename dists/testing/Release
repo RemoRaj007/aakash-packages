@@ -1,20 +1,20 @@
 Architectures: amd64
 Codename: testing
 Components: main
-Date: Sat, 26 Dec 2026 19:18:31 +0000
+Date: Sat, 26 Dec 2026 20:15:56 +0000
 Label: Aakash AI OS
 Origin: Aakash AI OS
 Suite: testing
-Valid-Until: Fri, 26 Mar 2027 19:18:31 UTC
+Valid-Until: Fri, 26 Mar 2027 20:15:56 UTC
 MD5Sum:
- 156fc87bd0ceb64db789c13dca25a490            44586 main/binary-amd64/Packages
- 6493df29cbff16b7b262373f60a61e2e             7596 main/binary-amd64/Packages.gz
+ 9e08ce20dbfed856d537f2e257bb6b5d            45926 main/binary-amd64/Packages
+ 4ff4197fb7a29b93bf6d494a52a555fe             7783 main/binary-amd64/Packages.gz
 SHA1:
- 471849a4c217101ff6d439e6541738c4bf4d21e9            44586 main/binary-amd64/Packages
- 8a3cba6ccc23724c1d5b4c74b2d361ab89c8d26e             7596 main/binary-amd64/Packages.gz
+ 75ecff275b63e9c591d275cc52d447957d53bf39            45926 main/binary-amd64/Packages
+ 53fdc1dcbfd0073dbebc28705860a007d5865a31             7783 main/binary-amd64/Packages.gz
 SHA256:
- b5b05c72af8ef0d681f232d9e39dee047ea67ca7ae872f838d139cd7dd2a2641            44586 main/binary-amd64/Packages
- 40aa574e03ff3e9e84e3b411aaa06f05de824d22451d37b704e0fbc4764400d0             7596 main/binary-amd64/Packages.gz
+ ae57bab59bc6f8b5f6f3a060348a326778f4d47cdbea9aedc2e92bf332313632            45926 main/binary-amd64/Packages
+ 7469bb0120406d25e007a0adad9efc0ee743f3603db0d0ad7fb47754e81ae348             7783 main/binary-amd64/Packages.gz
 SHA512:
- 115dc281ba70939646ade59ca4374223ef6633c477a95b9e1bf6c2f833d21d6b97895710a99e6cb81dfb79bf7604c69fc0a972ff33acf5aa8a0cad27a2540436            44586 main/binary-amd64/Packages
- 12eaea7fad96510866dd537da7593fc969ddd2fb50922cc1fd5c8e9a58b5b363f9b5ca34e072e28f079eeefbf33aeb1de3bc338b4118a4bfc822bc43d71acabd             7596 main/binary-amd64/Packages.gz
+ 2587a8fcc89e0b293b0e205f6a2c62961d51cb263f1ded479a4925a226f5727c9e6cb927f829441c1f7d5d0e97e01dd780ffa2a7978766c80c6382bc5aa7e8dd            45926 main/binary-amd64/Packages
+ d86f23dcc5bd05978e65fb490e06d038e1852fcb66e138e395f12cc7a15822d67b8727daf003864ca2c58faac8deee4632ab5281e415bad0201cb39452eaaa25             7783 main/binary-amd64/Packages.gz
