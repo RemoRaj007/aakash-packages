@@ -4,27 +4,27 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 21 Dec 2026 11:51:00 +0000
+Date: Sat, 26 Dec 2026 07:28:37 +0000
 Label: Aakash AI OS
 Origin: Aakash AI OS
 Suite: stable
-Valid-Until: Sun, 21 Mar 2027 11:51:00 UTC
+Valid-Until: Fri, 26 Mar 2027 07:28:37 UTC
 MD5Sum:
  85094cd2f00fb0c435f4e22405d0cc96            23307 main/binary-amd64/Packages
- 1e2fad09234d30a5a2fd8f74186267bd             4519 main/binary-amd64/Packages.gz
+ d6fd156c2858f9f6f87780cc8cf970a5             4519 main/binary-amd64/Packages.gz
 SHA1:
  93f0d1c6f91747fda26442faee367b66a7de4f5e            23307 main/binary-amd64/Packages
- af2cd2db98dc0e545469b5bc8be135ab61faf2a9             4519 main/binary-amd64/Packages.gz
+ 2346a35fac03553e318a33af8ec63bef3cabd1ee             4519 main/binary-amd64/Packages.gz
 SHA256:
  0db8ab8564f8026b1d64e932304f088d5a7092a79d3f7c6e7b9d82ef1e4aa05f            23307 main/binary-amd64/Packages
- 1696f63e5f674cf74647f9bb2a05506986216bdd3d307481620e244179cbecf9             4519 main/binary-amd64/Packages.gz
+ 5895856b629021e4dfb7b36a914a99a289c6ce37c2699b6f4a66ce5e840a3e04             4519 main/binary-amd64/Packages.gz
 SHA512:
  1fe501b7e2633a1484b2f900509f587428662a56714f59ee76287b128e51d349b6479ffa0570556abcc2e2aea65ece81a7daae3dbe9ab9bf7b05923de2f37409            23307 main/binary-amd64/Packages
- 253c39c5f43ad87f9ef19fee8462414c2de8a1cb445f527defb8e2b23cbd9d73cac7eaf8a3effa204a8207d643b9d1b71a0e9710b20bc1c396429f0150f6c626             4519 main/binary-amd64/Packages.gz
+ 2990f8a81c2c433cddd1f6f80325124351b2bd6689945258db88c4706d834ce50ddacdbb9d70456569d9b7bf94f8c33e20b80d3729f6f91fcbcae5d02c6172c5             4519 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQThLzrKZFv/ABYDfcSLS4sojFx0TAUCaykSpAAKCRCLS4sojFx0
-TBlGAQCfbFwGwiaxWiTXcyHSa7xSuVkadFaSXuNnRI3jzM0KggD+PqewIn0B2EqW
-ta2QfuDeNM2+8+jSofZ6r1ZR5+8obQg=
-=/4ji
+iHUEARYKAB0WIQThLzrKZFv/ABYDfcSLS4sojFx0TAUCay9spQAKCRCLS4sojFx0
+TJDaAP9p7YsnWvQgnvabhaOk0X83D7n6/8JuZJgFItlhG2DAtgD/SOGReW7jP1yg
+CqaMT8ReikQKcEBISg4sB6XpcukN3wM=
+=pnEB
 -----END PGP SIGNATURE-----
