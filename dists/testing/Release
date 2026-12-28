@@ -1,20 +1,20 @@
 Architectures: amd64
 Codename: testing
 Components: main
-Date: Sun, 27 Dec 2026 03:23:35 +0000
+Date: Mon, 28 Dec 2026 13:09:55 +0000
 Label: Aakash AI OS
 Origin: Aakash AI OS
 Suite: testing
-Valid-Until: Sat, 27 Mar 2027 03:23:35 UTC
+Valid-Until: Sun, 28 Mar 2027 13:09:55 UTC
 MD5Sum:
  ae1b97a09864407bdd884c9d6eda59e4            57847 main/binary-amd64/Packages
- 471a89421e3ec928aa346b256d21eb87             9463 main/binary-amd64/Packages.gz
+ c54041287dfed729c48f4efbe9c6fb5e             9463 main/binary-amd64/Packages.gz
 SHA1:
  db2286276140887f0ab866f94d4e4cb9f106ce6c            57847 main/binary-amd64/Packages
- cdfa846a8f9c3cab7a27ad54b7c387509b543dff             9463 main/binary-amd64/Packages.gz
+ 6ff2f08efbc7ac51f1b02a0183026c1cb5f1e437             9463 main/binary-amd64/Packages.gz
 SHA256:
  1668bc2afcceb743ca9fb2dfa3139fcda9e4eb7a30092e839d7b6ae8bd10077f            57847 main/binary-amd64/Packages
- 9606776dddaf5235f0f66a461719a06c5cd280149e32c405e876c1a5d6160066             9463 main/binary-amd64/Packages.gz
+ a6cfefc94262b56782800824cce0fb9c8e2f8d50e3794335a6931f95a8b4ef6f             9463 main/binary-amd64/Packages.gz
 SHA512:
  425d74546dd6114f38d36b57417591b53d315f3893de8c5e5a7f341213fb1d65dcb3d388a1b25136ca53b858921d1f075d6b746e17e42dc56eeda163fc7245c6            57847 main/binary-amd64/Packages
- eb5b636f0502399ef5c4ffeef2a3c78b254d3f02143eb4b7651d55bd8a30235926d5a43650f9106089f4640c5ea5b47b0af5719de2597d77ce8ec7a278e94314             9463 main/binary-amd64/Packages.gz
+ 186648aa715f3f2c8a0bf3b0e1bd9173fa799fd069d9b9a1b88d7ce2e860bf249bafaac2831003026b34fd5df3ece5fbee8a0d9f0ddf4dc589b608a8b57003c0             9463 main/binary-amd64/Packages.gz
